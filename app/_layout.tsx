@@ -5,6 +5,8 @@ import 'react-native-reanimated';
 
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
+import "../src/i18n";
+
 export const unstable_settings = {
   anchor: '(tabs)',
 };
